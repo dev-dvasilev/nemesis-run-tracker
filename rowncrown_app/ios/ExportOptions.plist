@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Use 'development' for Firebase App Distribution testing -->
+    <!-- Change to 'app-store' when submitting to App Store -->
+    <key>method</key>
+    <string>development</string>
+
+    <!-- Your Apple Team ID — find it at developer.apple.com → Account → Membership -->
+    <key>teamID</key>
+    <string>YOUR_TEAM_ID</string>
+
+    <key>compileBitcode</key>
+    <false/>
+
+    <key>stripSwiftSymbols</key>
+    <true/>
+
+    <key>thinning</key>
+    <string>&lt;none&gt;</string>
+</dict>
+</plist>

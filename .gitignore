@@ -1,0 +1,56 @@
+# Secrets — NEVER commit
+.env
+.env.firebase
+backend/RunCrown.Api/appsettings.Development.json
+backend/RunCrown.Api/appsettings.Production.json
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.user.lock
+**/.vs/
+**/*.DotSettings.user
+
+# Flutter
+rowncrown_app/.dart_tool/
+rowncrown_app/build/
+rowncrown_app/.flutter-plugins
+rowncrown_app/.flutter-plugins-dependencies
+rowncrown_app/pubspec.lock
+
+# iOS / macOS
+rowncrown_app/ios/Pods/
+rowncrown_app/ios/.symlinks/
+rowncrown_app/macos/Pods/
+rowncrown_app/macos/.symlinks/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Android
+rowncrown_app/android/.gradle/
+rowncrown_app/android/local.properties
+rowncrown_app/android/app/google-services.json
+rowncrown_app/android/key.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+.vs/
+*.suo
+*.DS_Store
+Thumbs.db

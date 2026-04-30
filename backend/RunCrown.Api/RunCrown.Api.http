@@ -1,0 +1,6 @@
+@RunCrown.Api_HostAddress = http://localhost:5172
+
+GET {{RunCrown.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

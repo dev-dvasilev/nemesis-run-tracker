@@ -1,0 +1,5 @@
+# Add tester email addresses here, one per line
+# Lines starting with # are ignored
+# Example:
+# friend@gmail.com
+# colleague@company.com
